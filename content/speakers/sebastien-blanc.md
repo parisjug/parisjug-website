@@ -1,13 +1,9 @@
 ---
 title: "Sébastien Blanc"
 twitter: "sebi2706"
+linkedin: "https://www.linkedin.com/in/s%C3%A9bastien-blanc-08a73b1/"
+bluesky: "sebi2706.bsky.social"
 ---
 
-Sébastien est directeur de l'expérience développeur chez Red Hat. Il se
-considère comme un Passion-Driven-Developer avec comme objectif
-principal de partager au maximum sa passion en donnant des conférences
-ou bien encore en écrivant des articles. Avant d'être Developer
-Advocate, Sébastien a  passé 15 ans dans l'ingénierie logicielle,
-essentiellement orienté autour de Java EE. Durant son temps libre, il
-aime apprendre le code aux enfants et pratique le Kobudo, un vieil Art
-Martial japonais.
+Directeur technique chez SCIAM, Sébastien est un « Passion-Driven-Developer » avec un objectif principal : rendre les développeurs heureux.
+Il partage sa passion à travers des talks pragmatiques, fun et centrés sur le live coding.
