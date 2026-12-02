@@ -4,10 +4,9 @@ draft: false
 publishDate: 2026-11-01
 register: "https://www.helloasso.com/associations/bjpc/evenements/novembre-2026"
 tags:
- - GPU
- - JVM
- - LLM
- - TornadoVM
+- ai
+- java
+- performance
 owner: 
 title: "Soirée TornadoVM [en]"
 videos:

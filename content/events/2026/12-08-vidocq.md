@@ -4,11 +4,8 @@ draft: false
 publishDate: 2026-12-01
 register: "https://www.helloasso.com/associations/bjpc/evenements/decembre-2026-1"
 tags:
- - Vidocq
- - Jakarta EE
- - MicroProfile
- - Java 25
- - Live coding
+- java
+- jee
 owner: 
 title: "Soirée Vidocq, la stack Java souveraine"
 #videos:

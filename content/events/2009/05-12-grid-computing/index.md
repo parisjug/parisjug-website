@@ -2,7 +2,7 @@
 date: 2009-05-12T19:00:00
 publishDate: 2009-05-01
 tags:
-- cloud 
+- cloud
 title: "Soirée Grid Computing"
 ---
 
