@@ -31,6 +31,11 @@ L’inscription implique de posséder une adresse mail valide sur laquelle vous 
 
 {{< register-section >}}
 
+<!-- TODO: supprimer cette section une fois le lien HelloAsso activé -->
+## Inscription
+
+Les inscriptions ouvriront le **jeudi 3 décembre 2026 à 7h00**.
+
 ## Détails
 
 ### 19h00 : Accueil
