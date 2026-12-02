@@ -3,7 +3,7 @@ date: 2026-12-08T19:00:00
 draft: false
 publishDate: 2026-12-01
 # TODO: décommenter avec le bon lien une fois l'événement HelloAsso créé
-#register: "https://www.helloasso.com/associations/bjpc/evenements/decembre-2026"
+register: "https://www.helloasso.com/associations/bjpc/evenements/decembre-2026-1"
 tags:
  - Vidocq
  - Jakarta EE
