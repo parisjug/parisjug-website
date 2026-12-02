@@ -2,7 +2,6 @@
 date: 2026-12-08T19:00:00
 draft: false
 publishDate: 2026-12-01
-# TODO: décommenter avec le bon lien une fois l'événement HelloAsso créé
 register: "https://www.helloasso.com/associations/bjpc/evenements/decembre-2026-1"
 tags:
  - Vidocq
@@ -30,11 +29,6 @@ L’inscription implique de posséder une adresse mail valide sur laquelle vous 
 **Toute inscription non confirmée ne sera pas prise en compte !**
 
 {{< register-section >}}
-
-<!-- TODO: supprimer cette section une fois le lien HelloAsso activé -->
-## Inscription
-
-Les inscriptions ouvriront le **jeudi 3 décembre 2026 à 7h00**.
 
 ## Détails
 
