@@ -8,7 +8,9 @@ tags:
 - jee
 owner: 
 title: "Soirée Vidocq, la stack Java souveraine"
-#videos:
+videos:
+- https://www.youtube.com/watch?v=ig_INDVmHBY
+- https://www.youtube.com/watch?v=Jyxons4NNY8
 ---
 
 ## Date et lieu
