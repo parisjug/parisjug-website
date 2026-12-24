@@ -36,7 +36,7 @@ docker run --rm -it \
 
 To generate a preview deployment of a pull request:
 
-1. Comment `/preview` on the pull request
+1. Someone with write access to this repository comments `/preview` on the pull request (comments from anyone else are ignored)
 2. The GitHub Actions workflow will automatically build and deploy the site to Surge.sh
 3. A preview URL will be posted as a comment (e.g., `https://pr-123-parisjug-preview.surge.sh`)
 
