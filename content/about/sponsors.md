@@ -5,19 +5,9 @@ toc: true
 
 ## Sponsors Platinium
 
-### Agorapulse
+<!-- ### Doctolib
 
-{{< figure src="/img/sponsors/2026/agorapulse.svg" alt="Agorapulse" class="sponsor-svg-logo" >}}
-
-Depuis 2011, Agorapulse propose une solution de Social Media Management, pour aider les marques, entreprises et agences à gérer efficacement leur présence sur les réseaux sociaux.
-
-Afin de supporter sa croissance (plus de 8 000 clients), la plate-forme technique s'appuie sur AWS pour l'infra, Angular pour le front et Java pour le back, notamment le framework Micronaut.
-
-[Site Web](https://www.agorapulse.com) - [Blog technique]( https://medium.com/agorapulse-stories/tech/home)
-
-### Doctolib
-
-{{< figure src="/img/sponsors/2026/doctolib.svg" alt="Doctolib" class="sponsor-svg-logo" >}}
+{{< figure src="/img/sponsors/2027/doctolib.svg" alt="Doctolib" class="sponsor-svg-logo" >}}
 
 No one should feel alone in their experience of care. At Doctolib, we’re setting a new pulse for healthcare, helping people be healthier and improving the daily lives of health professionals.
 
@@ -25,11 +15,11 @@ With more than 3000 employees across France, Germany, Italy, and the Netherlands
 
 Today, over 90 million people use Doctolib to manage their health and find care, while 420K health professionals use Doctolib to focus on what matters most: caring for patients.
 
-[Site Web](https://www.doctolib.fr/) - [Carrières](https://careers.doctolib.fr/)
+[Site Web](https://www.doctolib.fr/) - [Carrières](https://careers.doctolib.fr/) -->
 
-### Margo
+<!-- ### Margo
 
-{{< figure src="/img/sponsors/2026/margo.svg" alt="Margo" class="sponsor-svg-logo" >}}
+{{< figure src="/img/sponsors/2027/margo.svg" alt="Margo" class="sponsor-svg-logo" >}}
 
 Depuis 20 ans, MARGO intervient sur des défis technologiques majeurs, de la Data et l'IA aux architectures Cloud. Pour nous, l'excellence se traduit par la capacité à dompter ces enjeux critiques pour en faire des opportunités.
 
@@ -40,21 +30,21 @@ Vous progressez ainsi en continu sur des missions stratégiques et boostez votre
 Notre promesse : du sur-mesure au service de votre ambition. L'excellence ne s'acquiert pas, elle se cultive.
 Rejoindre MARGO, c’est la garantie de rester à la pointe de votre expertise.
 
-[Site Web](https://www.margo.com/)
+[Site Web](https://www.margo.com/) -->
 
 
 ### Mirakl
 
-{{< figure src="/img/sponsors/2026/mirakl.svg" alt="Mirakl" class="sponsor-svg-logo" >}}
+{{< figure src="/img/sponsors/2027/mirakl.svg" alt="Mirakl" class="sponsor-svg-logo" >}}
 
 Nous développons une solution logicielle de marketplace en SaaS qui façonne l’e-commerce de demain.
 Déjà utilisée par des clients comme Carrefour, Darty, Galeries Lafayette ou Macy's, notre solution est développée par une équipe technique expérimentée pour supporter de fortes charges et volumétries de données en s’appuyant principalement sur les technologies Java, Go, PostgreSQL, Kafka, Elasticsearch…
 
 Envie d'en savoir plus? Rendez-vous sur, visitez [www.mirakl.com](http://www.mirakl.com/).
 
-### OCTO Technology Part of Accenture
+<!-- ### OCTO Technology Part of Accenture
 
-{{< figure src="/img/sponsors/2026/octo.svg" alt="Octo Technology" class="sponsor-svg-logo" >}}
+{{< figure src="/img/sponsors/2027/octo.svg" alt="Octo Technology" class="sponsor-svg-logo" >}}
 
 - Digital thinkers & doers.
 - Cabinet de conseil et de réalisation it
@@ -69,25 +59,11 @@ Dans un monde complexe aux ressources finies, nous recherchons ensemble de meill
 
 Si OCTO a acquis au fil des ans un positionnement de leader d’opinion, c’est grâce à une politique éditoriale qui privilégie des contenus utiles, écrits par nos experts et mis en valeur par la créativité de nos équipes artistiques.
 
-[Site Web](https://octo.com/)
-
-### Oxiane
-
-{{< figure src="/img/sponsors/2026/oxiane.svg" alt="Oxiane" class="sponsor-svg-logo" >}}
-
-Oxiane est depuis près de 20 ans une société de services en informatique qui s’attache à constituer une équipe de talents, autocritique et solidaire, animée par des gens qui cherchent à comprendre et à partager ce qu’ils font.  
-Notre activité porte sur l’ingénierie, le conseil et la formation autour des nouvelles technologies informatiques.  
-Composée de plus de 50 consultants experts passionnés par le développement, notre équipe applique chaque jour notre motto :
-
-* ANTICIPER - votre SI
-* COMPRENDRE - les concepts
-* TRANSMETTRE - notre savoir
-
-[Site Web](https://www.oxiane.com/)
+[Site Web](https://octo.com/) -->
 
 ### Renault Digital
 
-{{< figure src="/img/sponsors/2026/renault-digital.svg" alt="Renault Digital" class="sponsor-svg-logo" >}}
+{{< figure src="/img/sponsors/2027/renault-digital.svg" alt="Renault Digital" class="sponsor-svg-logo" >}}
 
 Le développement du digital fait avancer notre métier de constructeur : les véhicules sont de plus en plus connectés et les outils de conception numérique, la robotique, l’analyse des données d’usage de nos véhicules ou des comportements des clients sont autant de moyens pour développer l’entreprise.
 Les outils de travail bénéficient de l’évolution des technologies; ils sont plus connectés, plus collaboratifs.
@@ -96,9 +72,9 @@ Elle doit devenir une communauté d’experts en terme de pratiques digitales, c
 
 [Site Web](https://group.renault.com/talents/nos-metiers/digital/)
 
-### Sciam
+<!-- ### Sciam
 
-{{< figure src="/img/sponsors/2026/sciam.svg" alt="Sciam" class="sponsor-svg-logo" >}}
+{{< figure src="/img/sponsors/2027/sciam.svg" alt="Sciam" class="sponsor-svg-logo" >}}
 
 SCIAM est une société de conseil en innovation et transformation des organisations fondée sur le dialogue entre technologies et sciences humaines.
 
@@ -110,7 +86,7 @@ Les 20 dernières années ont bouleversé l’interaction que les consommateurs 
 
 Nous observons que les entreprises qui dominent leurs marchés se reposent sur une vision partagée, des individus divers et engagés, une organisation flexible et efficace.
 
-Suivez nous sur les réseaux sociaux : [Twitter](https://twitter.com/SCIAM_FR) - [LinkedIn](https://www.linkedin.com/company/sciamfr/)
+Suivez nous sur les réseaux sociaux : [Twitter](https://twitter.com/SCIAM_FR) - [LinkedIn](https://www.linkedin.com/company/sciamfr/) -->
 
 
 
