@@ -9,3 +9,4 @@ resources/_gen
 # IJ
 .idea/
 *.iml
+static/img/sponsors/*/*.png
